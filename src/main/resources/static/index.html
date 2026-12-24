@@ -38,7 +38,7 @@
     <section class="dashboard-grid">
 
 
-        <!-- TENSÃO -->
+        <!-- TENSÃO DA BATERIA -->
 
         <div class="card">
 
@@ -68,7 +68,7 @@
         </div>
 
 
-        <!-- VEÍCULO -->
+        <!-- STATUS DO VEÍCULO -->
 
         <div class="card">
 
@@ -91,6 +91,7 @@
             <div class="sub-info">
 
                 Dispositivo:
+
                 <strong id="dispositivo">
                     --
                 </strong>
@@ -127,16 +128,45 @@
     </section>
 
 
-    <!-- ÁREA FUTURA -->
+    <!-- PARÂMETROS DO VEÍCULO -->
 
     <section class="card futuro">
 
         <h2>Parâmetros do veículo</h2>
 
-        <p>
-            RPM, velocidade, temperatura do motor,
-            MAP e MAF serão adicionados nesta seção.
-        </p>
+        <!-- TEMPERATURA DO MOTOR -->
+
+        <div class="parametro">
+
+            <h3>🌡️ Temperatura do motor</h3>
+
+            <div class="valor-principal">
+
+                <span id="temperatura-motor">
+                    --.--
+                </span>
+
+                <span class="unidade">
+                    °C
+                </span>
+
+            </div>
+
+            <button id="btn-temperatura"
+                    type="button">
+
+                Consultar temperatura do motor
+
+            </button>
+
+            <div id="status-temperatura"
+                 class="status-text">
+
+                Aguardando consulta...
+
+            </div>
+
+        </div>
 
     </section>
 
